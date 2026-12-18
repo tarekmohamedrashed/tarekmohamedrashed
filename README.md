@@ -1,6 +1,6 @@
 # Hi, I'm Tarek 👋
 
-### Front-End Developer | React · Next.js · Angular · TypeScript
+### Front-End Developer | React · Next.js ·  TypeScript
 
 I build fast, responsive and SEO-friendly web apps, and turn Figma designs into clean user interfaces.
 
