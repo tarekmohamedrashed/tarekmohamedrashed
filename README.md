@@ -34,6 +34,13 @@ I build fast, responsive and SEO-friendly web apps, and turn Figma designs into 
 
 Also: Angular Material · NgRx · Angular Universal · Jasmine & Karma · Context API · REST APIs (AJAX) · Agile · SEO & Web Performance
 
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [**Operio**](https://github.com/tarekmohamedrashed/operio) | Bilingual (Arabic/English) system for tracking contracting operations, from technical approval to financial award. Training project with demo data. | Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS |
+| [**Aman Al Nukhba**](https://github.com/tarekmohamedrashed/aman-car-inspection) | Bilingual marketing website for a car inspection service in the UAE. | React · Vite · Tailwind CSS · React Router |
+
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/tarek-rashed-3258582aa/)
