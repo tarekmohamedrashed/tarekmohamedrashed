@@ -39,7 +39,8 @@ Also: Angular Material · NgRx · Angular Universal · Jasmine & Karma · Contex
 | Project | Description | Tech | Links |
 |---|---|---|---|
 | **Operio** | Bilingual (Arabic/English) system for tracking contracting operations, from technical approval to financial award. Training project with demo data. | Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS | [Live Demo](https://operio-ebon.vercel.app) · [Code](https://github.com/tarekmohamedrashed/operio) |
-| **Aman Al Nukhba** | Bilingual marketing website for a car inspection service in the UAE. | React · Vite · Tailwind CSS · React Router | [Live Demo](https://aman-car-inspection.vercel.app) · [Code](https://github.com/tarekmohamedrashed/aman-car-inspection) |(https://github.com/tarekmohamedrashed/aman-car-inspection) |
+| **Aman Al Nukhba** | Bilingual marketing website for a car inspection service in the UAE. | React · Vite · Tailwind CSS · React Router | [Live Demo](https://aman-car-inspection.vercel.app) · [Code](https://github.com/tarekmohamedrashed/aman-car-inspection) |
+| **Shaghaf** | Showcase website for a carpentry workshop. | React · Bootstrap · React Router · EmailJS | [Live Demo](https://shaghaf-flame.vercel.app) · [Code](https://github.com/tarekmohamedrashed/shaghaf) |
 
 ## 📫 Let's Connect
 
